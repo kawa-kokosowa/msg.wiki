@@ -1,3 +1,5 @@
+# Minimal Ubuntu Setup
+
 Getting `msgboard` to run in Ubuntu is very simple!
 
   1. `sudo apt install redis-server`
