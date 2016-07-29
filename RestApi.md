@@ -64,7 +64,7 @@ Get a range of messages using a "limit" and an "offset."
 
 HTTPie examples:
 
-  * `http GET localhost:5000/messages limit=10 offset=20`
+  * `http GET localhost:5000/messages limit:=10 offset:=20`
 
 ## Message
 
